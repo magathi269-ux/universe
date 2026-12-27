@@ -1,4 +1,4 @@
-/* My Little Universe: original procedural WebGL adventure, no external assets. */
+/* Universe: original procedural WebGL adventure, no external assets. */
 const destinations=[
 {id:'academics',name:'Cloverhall Academy',icon:'✦',at:[-33,6,-18],door:[-33, -8],cam:[-49,29,25]},
 {id:'hackathons',name:'Firefly Foundry',icon:'⚡',at:[-7,6,-17],door:[-7,-7],cam:[-22,27,24]},
